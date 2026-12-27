@@ -1,8 +1,10 @@
-# Full-Magic-Pack
-Pack containing nearly all public Magic templates for MSE, except outdated ones. You can submit things we're missing via Pull Request or linking a source in Issues.
+# M15-Magic-Pack
+Pack containing public M15 templates for MSE.
+
+Please open issues and pull requests on [the Full Pack repo](https://github.com/MagicSetEditorPacks/Full-Magic-Pack), they may be missed if opened on the subrepos.
 
 # Installation
-1. Download [this zip file](https://github.com/MagicSetEditorPacks/Full-Magic-Pack/archive/refs/heads/main.zip).
+1. Download [this zip file](https://github.com/MagicSetEditorPacks/M15-Magic-Pack/archive/refs/heads/main.zip).
 2. Extract the zip file. It will contain 5 items:
     * a subfolder `data`, which is where the templates are installed.
     * a subfolder `Magic - Fonts`, which contains necessary font files.
@@ -15,12 +17,3 @@ Pack containing nearly all public Magic templates for MSE, except outdated ones.
 1. Launch MSE.
 2. Select your desired language at the bottom right of the welcome window.
 3. Whenever you create a new Set, go to Set info tab > Defaults and Automation section > Card language > select your desired language.
-
-# CardConjurer
-Some template images are provided by [CardConjurer](https://cardconjurer.com/):
-* Innistrad Double Feature
-* JP Mystical Archive, PT Box for Mystical Archives
-* New Capenna Art Deco, Golden Age, Skyscraper Showcases
-* Praetor Showcase
-* Theros Constellations
-* Unfinity Attractions
